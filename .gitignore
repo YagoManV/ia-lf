@@ -8,10 +8,6 @@ models/
 # ── Memoria académica (documento del TFG) ────────────────────────────────────
 memoria/
 
-# ── Configuración privada del asistente ──────────────────────────────────────
-CLAUDE.md
-.claude/
-
 # ── Python ───────────────────────────────────────────────────────────────────
 __pycache__/
 *.py[cod]
