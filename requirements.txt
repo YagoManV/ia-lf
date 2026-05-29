@@ -1,0 +1,50 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# requirements.txt — IA para Lectura Fácil (TFG)
+#
+# Entorno validado: conda env `tfg-lf`, Python 3.12, CUDA 12.6,
+# GPU NVIDIA GeForce RTX 4060 Laptop (8 GB VRAM).
+#
+# Instalación en un entorno conda limpio:
+#   conda create -n tfg-lf python=3.12
+#   conda activate tfg-lf
+#   pip install -r requirements.txt
+#
+# Nota sobre PyTorch y CUDA:
+#   La línea `torch` de abajo instala la variante CPU por defecto.
+#   Para GPU, reemplázala con la variante adecuada a tu versión de CUDA:
+#
+#   CUDA 12.6 (este entorno):
+#     pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cu126
+#
+#   Otras versiones de CUDA: https://pytorch.org/get-started/locally/
+# ──────────────────────────────────────────────────────────────────────────────
+
+
+# ── Aprendizaje automático ─────────────────────────────────────────────────────
+accelerate==1.12.0
+numpy==2.4.2
+torch==2.10.0
+
+
+# ── Modelos de lenguaje y tokenización ────────────────────────────────────────
+peft==0.18.1
+safetensors==0.7.0
+sentence-transformers==5.4.0
+sentencepiece==0.2.1
+tokenizers==0.22.2
+transformers==5.2.0
+
+
+# ── Métricas de evaluación ─────────────────────────────────────────────────────
+sacrebleu==2.6.0
+
+
+# ── Extracción de texto de PDF ─────────────────────────────────────────────────
+PyMuPDF==1.27.1
+
+
+# ── Notebooks Jupyter y visualización ─────────────────────────────────────────
+ipywidgets==8.1.8
+jupyterlab==4.5.5
+matplotlib==3.10.9
+tqdm==4.67.3
