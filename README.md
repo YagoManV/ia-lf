@@ -47,7 +47,12 @@ ia-lf/
 │   ├── 04_align_sentences.ipynb    # Alineado de frases 1:1/1:2/2:1 (El Principito)
 │   ├── 05_pipeline.ipynb           # Pipeline modular src/ — ambas fuentes combinadas
 │   ├── 06_train.ipynb              # Fine-tuning mT5-base con LoRA (3 configs)
+<<<<<<< HEAD
 │   └── 07_evaluate.ipynb           # Evaluación completa del modelo exportado
+=======
+│   ├── 07_evaluate.ipynb           # Evaluación completa del modelo exportado
+│   └── 08_demo.ipynb               # Demo interactiva: prueba libre y comparativa de configs
+>>>>>>> 144d6dd (Initial commit: pipeline, dataset y modelo simplificador LF)
 ├── reports/
 │   ├── figures/
 │   └── metrics/
